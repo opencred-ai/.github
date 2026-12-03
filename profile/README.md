@@ -1,5 +1,4 @@
-![opencred](https://raw.githubusercontent.com/opencred-ai/.github/main/profile/banner-dark.svg#gh-dark-mode-only)
-![opencred](https://raw.githubusercontent.com/opencred-ai/.github/main/profile/banner-light.svg#gh-light-mode-only)
+![opencred](https://raw.githubusercontent.com/opencred-ai/.github/main/profile/banner.svg)
 
 opencred keeps a public record of what people in AI have said: predictions, promises, and factual claims, and how they turned out. Anyone can point their own agent at the work queue to pull claims from public sources, check them against primary evidence, and judge them independently.
 
